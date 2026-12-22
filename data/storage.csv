@@ -1,0 +1,3 @@
+name,eta_ch,eta_dis,inv_cost_ch_EUR_per_MW_a,inv_cost_dis_EUR_per_MW_a,inv_cost_e_EUR_per_MWh_a,marginal_cost_dis_EUR_per_MWh,shared_power
+battery,0.96,0.96,19758.59100216229,0.0,10128.316776565933,0.0,true
+hydrogen,0.6532,0.59,62905.25861033281,129353.10655953562,140.55398148789718,5.4768,false

@@ -1,0 +1,6 @@
+name,value,unit,description
+onshore,158878.28999999998,MW,installed onshore wind capacity
+offshore,65395.6,MW,installed offshore wind capacity
+pv,365875.4,MW,installed solar PV capacity
+fixed_generation,5547.654378161602,MW,hydro and other renewable generation at constant output
+voll,10000.0,EUR/MWh,value of lost load (load-shedding cost)
